@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_download"> <!-- Verifique este ID -->
+
+    <fragment
+        android:id="@+id/navigation_download"
+        android:name="com.example.videoconveter.DownloadFragment"
+        android:label="Download"
+        tools:layout="@layout/fragment_download" />
+
+    <fragment
+        android:id="@+id/navigation_converter"
+        android:name="com.example.videoconveter.ConverterFragment"
+        android:label="Converter"
+        tools:layout="@layout/fragment_converter" />
+
+    <fragment
+        android:id="@+id/navigation_videos"
+        android:name="com.example.videoconveter.VideosFragment"
+        android:label="Videos"
+        tools:layout="@layout/fragment_videos" />
+</navigation>
